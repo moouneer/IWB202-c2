@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الوجبات - مطعم البيت</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">مطعم <span>البيت</span></div>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="AboutUs.html">من نحن</a></li>
+      <li><a href="Meals.html" class="active">الوجبات</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>قائمة الوجبات</h1>
+    <p>اختر وجبتك المفضلة من قائمتنا الشهية</p>
+  </div>
+
+  <!-- Meals Table -->
+  <div class="container">
+    <div class="card" style="padding: 0; overflow: hidden;">
+      <table id="mealsTable">
+        <thead>
+          <tr>
+            <th>الرمز</th>
+            <th>الوجبة</th>
+            <th>السعر</th>
+            <th>إظهار التفاصيل</th>
+            <th>اختيار</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- Meal 1 -->
+          <tr>
+            <td class="meal-code">SF-001</td>
+            <td class="meal-name">وجبة سمك بوري مشوي لشخصين</td>
+            <td><span class="price meal-price" data-price="110000">110,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="1">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-001" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-1">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Grilled_fish.jpg/320px-Grilled_fish.jpg" alt="سمك بوري مشوي" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">المصري</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">مأكولات بحرية</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>4 سمكات بوري أحمر، مغسول ومنظف</li>
+                    <li>بضعة أوراق من الأوريجانو الطازج، مقطعة</li>
+                    <li>1 ملعقة صغيرة من ملح الطعام</li>
+                    <li>1 ملعقة صغيرة من الفلفل الأسود المطحون</li>
+                  </ul>
+                  <h4 style="margin-top:10px;">الصلصة:</h4>
+                  <ul>
+                    <li>1 ملعقة كبيرة من زيت الزيتون</li>
+                    <li>3 فصوص ثوم مقشرة ومقطعة بشكل ناعم</li>
+                    <li>1 حبة فلفل أحمر طازج، منزوعة البذور ومقطعة إلى شرائح رفيعة</li>
+                    <li>بضعة أغصان من إكليل الجبل الطازجة</li>
+                    <li>6 حبات طماطم طرية، مفرومة</li>
+                    <li>½ ليمونة معصورة</li>
+                    <li>ضمة صغيرة من البقدونس الطازج المفروم</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Meal 2 -->
+          <tr>
+            <td class="meal-code">SF-002</td>
+            <td class="meal-name">طبق الروبيان المشوي مع الثوم</td>
+            <td><span class="price meal-price" data-price="85000">85,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="2">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-002" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-2">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Grilled_shrimp.jpg/320px-Grilled_shrimp.jpg" alt="روبيان مشوي" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">البحر المتوسط</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">مأكولات بحرية</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>500 غرام روبيان طازج مقشر</li>
+                    <li>4 فصوص ثوم مهروسة</li>
+                    <li>3 ملاعق زيت زيتون</li>
+                    <li>عصير ليمونة واحدة</li>
+                    <li>ملح، فلفل، بهارات مشكلة</li>
+                    <li>بقدونس طازج للتزيين</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Meal 3 -->
+          <tr>
+            <td class="meal-code">SF-003</td>
+            <td class="meal-name">كباب لحم بالفحم مع المشاوي</td>
+            <td><span class="price meal-price" data-price="75000">75,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="3">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-003" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-3">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seekh_kebab.jpg/320px-Seekh_kebab.jpg" alt="كباب مشوي" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">الشامي</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">مشاوي</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>500 غرام لحم بقر مفروم ناعم</li>
+                    <li>بصل مفروم، بقدونس، ملح، فلفل</li>
+                    <li>بهارات الكباب المشكلة</li>
+                    <li>يُقدم مع خبز، طماطم شوية، بصل، بقدونس</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Meal 4 -->
+          <tr>
+            <td class="meal-code">SF-004</td>
+            <td class="meal-name">دجاج مشوي بالليمون والأعشاب</td>
+            <td><span class="price meal-price" data-price="60000">60,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="4">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-004" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-4">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Good_Food_Display_-_NCI_Visuals_Online.jpg/320px-Good_Food_Display_-_NCI_Visuals_Online.jpg" alt="دجاج مشوي" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">المتوسطي</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">دواجن</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>دجاجة كاملة مقطعة أو أرباع دجاج</li>
+                    <li>عصير ليمونتين</li>
+                    <li>زيت زيتون، ثوم، روزماري، زعتر</li>
+                    <li>ملح، فلفل أسود، بابريكا</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Meal 5 -->
+          <tr>
+            <td class="meal-code">SF-005</td>
+            <td class="meal-name">صيادية سمك بالأرز لشخصين</td>
+            <td><span class="price meal-price" data-price="95000">95,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="5">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-005" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-5">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Fish_and_rice.jpg/320px-Fish_and_rice.jpg" alt="صيادية سمك" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">الشامي</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">مأكولات بحرية</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>سمكة كبيرة (دنيس أو باس) مقطعة</li>
+                    <li>2 كوب أرز أبيض</li>
+                    <li>بصل، طماطم، كزبرة، كمون</li>
+                    <li>زيت نباتي، ملح، فلفل، كركم</li>
+                    <li>مكسرات للتزيين (لوز، صنوبر)</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Meal 6 -->
+          <tr>
+            <td class="meal-code">SF-006</td>
+            <td class="meal-name">حمص بالطحينة مع الخبز العربي</td>
+            <td><span class="price meal-price" data-price="25000">25,000 ل.س</span></td>
+            <td><button class="toggle-btn" data-meal="6">+</button></td>
+            <td><input type="checkbox" name="meal" value="SF-006" /></td>
+          </tr>
+          <tr class="detail-row" id="detail-6">
+            <td colspan="5">
+              <div class="detail-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Hummus_from_The_Nile.jpg/320px-Hummus_from_The_Nile.jpg" alt="حمص" onerror="this.style.display='none'" />
+                <div class="detail-text">
+                  <h4>المطبخ: <span class="badge">الشامي</span></h4>
+                  <h4>تصنيف الطعام: <span class="badge">مقبلات</span></h4>
+                  <h4 style="margin-top:10px;">المكونات:</h4>
+                  <ul>
+                    <li>حمص مسلوق، طحينة، عصير ليمون</li>
+                    <li>ثوم، ملح، زيت زيتون</li>
+                    <li>يُزيّن بالبابريكا وبذور الرمان</li>
+                  </ul>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Continue Button -->
+    <div style="text-align: left; margin-top: 20px;">
+      <button id="continueBtn" class="btn btn-accent">متابعة ←</button>
+    </div>
+
+    <!-- ===== Order Form ===== -->
+    <div id="orderForm" class="card" style="margin-top: 30px;">
+      <h2 class="form-title">بيانات الطلب</h2>
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="fullName">الاسم الكامل (أحرف عربية فقط) <span style="color:red">*</span></label>
+        <input type="text" id="fullName" class="form-control" placeholder="مثال: أحمد محمد السيد" />
+        <span class="error-msg" id="nameError"></span>
+      </div>
+
+      <!-- National ID -->
+      <div class="form-group">
+        <label for="nationalId">الرقم الوطني (11 خانة) <span style="color:red">*</span></label>
+        <input type="text" id="nationalId" class="form-control" placeholder="مثال: 01234567890" maxlength="11" />
+        <span class="error-msg" id="idError"></span>
+        <small style="color: var(--text-muted); font-size:12px;">
+          الخانتان الأخيرتان تمثلان رمز المحافظة: 01-02-03-04-05-06-07-08-09-10-11-12-13-14
+        </small>
+      </div>
+
+      <!-- Birthdate -->
+      <div class="form-group">
+        <label for="birthdate">تاريخ الولادة (yyyy-mm-dd)</label>
+        <input type="text" id="birthdate" class="form-control" placeholder="مثال: 2000-05-15" />
+        <span class="error-msg" id="birthdateError"></span>
+      </div>
+
+      <!-- Mobile -->
+      <div class="form-group">
+        <label for="mobile">رقم الموبايل (Syriatel / MTN)</label>
+        <input type="text" id="mobile" class="form-control" placeholder="مثال: 0944123456" maxlength="10" />
+        <span class="error-msg" id="mobileError"></span>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="text" id="email" class="form-control" placeholder="مثال: name@example.com" />
+        <span class="error-msg" id="emailError"></span>
+      </div>
+
+      <div style="text-align: left; margin-top: 10px;">
+        <button id="submitBtn" class="btn btn-primary">إرسال الطلب</button>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+
+  <!-- ===== Order Summary Modal ===== -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-box">
+      <h2>🧾 ملخص طلبك</h2>
+      <div id="modalContent"></div>
+      <div style="text-align: left; margin-top: 20px;">
+        <button id="closeModal" class="btn btn-secondary">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 مطعم البيت — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="myFunctions.js"></script>
+</body>
+</html>
